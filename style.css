@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-image: url(background.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1750px 960px;
+}
+#home h1{
+    font-family: "Chewy", cursive;
+    font-size: 180px;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+#home h2{
+    font-family: "Yellowtail", cursive;
+    font-size: 60px;
+    color: white;
+    text-align: center;
+    padding-top:-20px;
+}
+nav{
+    text-align: right;
+    font-family: "Chewy", cursive;
+    word-spacing: 30px;
+    transform: translateX(-20px);
+}
+nav a{
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+}
+#home{
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#home button{
+    margin-top: 35px;
+    padding: 14px 45px;
+    font-family: "Chewy", cursive;
+    font-size: 46px;
+    color: white;
+    background: red;
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
